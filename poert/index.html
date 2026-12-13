@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohit Kumar | Web Developer Portfolio</title>
+<meta name="description" content="Portfolio of Mohit Kumar, a web developer experienced in web development and open source contributions.">
+<meta name="theme-color" content="#0a1520">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a1520'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%2356c8e0'%3EMK%3C/text%3E%3C/svg%3E">
+<script>try{document.documentElement.classList.add('js');if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{body:'var(--body)',cont:'var(--cont)',inp:'var(--inp)',title:'var(--title)',txt:'var(--txt)',mute:'var(--mute)',acc:'var(--acc)'},fontFamily:{sans:['Inter','sans-serif'],display:['Space Grotesk','sans-serif']}}}}</script>
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lucide@0.396.0/dist/umd/lucide.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body class="bg-body text-txt font-sans antialiased overflow-x-hidden">
+
+<!-- ============ NAVIGATION ============ -->
+<header id="hd" class="hd">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="#home" class="brand" aria-label="Home"><span class="brand-mark">MK</span><span class="brand-name" data-k="name">Mohit Kumar</span></a>
+    <div class="nav-right">
+      <div id="menu" class="menu">
+        <a class="nl" href="#home">Home</a><a class="nl" href="#about">About</a><a class="nl" href="#skills">Skills</a>
+        <a class="nl" href="#services">Services</a><a class="nl" href="#portfolio">Portfolio</a><a class="nl" href="#contact">Contact</a>
+      </div>
+      <button id="theme" class="icon-btn" aria-label="Toggle theme"></button>
+      <button id="hamb" class="icon-btn hamb" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i data-lucide="menu"></i></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+
+    <ul class="rail" aria-label="Social links">
+      <li><a data-s="linkedin" aria-label="LinkedIn" href="#"><i data-lucide="linkedin"></i></a></li>
+      <li><a data-s="twitter" aria-label="Twitter (X)" href="#"><svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></li>
+      <li><a data-s="github" aria-label="GitHub" href="#"><i data-lucide="github"></i></a></li>
+      <li class="rail-line" aria-hidden="true"></li>
+    </ul>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="hero-hi" style="--i:0">Hi, I'm</p>
+        <h1 class="hero-name" style="--i:1"><span>Mohit</span> <span class="grad">Kumar</span></h1>
+        <p class="hero-role" style="--i:2">Psycho Coder</p>
+        <p class="hero-sub" style="--i:3">Experience in Web development and open source contributions</p>
+        <div class="hero-cta" style="--i:4">
+          <a href="#contact" class="btn">Contact Me <i data-lucide="send"></i></a>
+          <a href="#portfolio" class="btn btn-ghost">View my work <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual" style="--i:2">
+        <div class="photo-frame"><img src="MohitKumar1.jpeg" alt="Portrait of Mohit Kumar" width="1026" height="995" fetchpriority="high"></div>
+        <span class="chip chip-a"><i data-lucide="code-2"></i>Web Developer</span>
+        <span class="chip chip-b"><i data-lucide="map-pin"></i><span data-k="location"></span></span>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-ind" aria-label="Scroll down to About"><span class="mouse"><i></i></span><span>Scroll</span></a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section"><div class="wrap">
+  <header class="sec-head"><p class="sec-eyebrow"><b>01</b>My Introduction</p><h2 class="sec-title">About Me</h2></header>
+  <div class="about-grid">
+    <figure class="about-photo">
+      <img src="MohitKumar1.jpeg" alt="Mohit Kumar" width="1026" height="995" loading="lazy">
+    </figure>
+    <div class="about-body">
+      <p class="lead"><span class="hl">Web Developer</span>, with knowledge and curious about new technologies, currently doing an intern in a company and other projects, delivering quality work.</p>
+      <div class="stats">
+        <div class="stat-card"><h3 class="stat">01+</h3><span>Years<br>experience</span></div>
+        <div class="stat-card"><h3 class="stat">02+</h3><span>Completed<br>certifications</span></div>
+        <div class="stat-card"><h3 class="stat">01</h3><span>companies<br>worked</span></div>
+      </div>
+      <a id="cv" href="assets/cv.pdf" download class="btn btn-ghost">Download CV <i data-lucide="download"></i></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section alt"><div class="wrap">
+  <header class="sec-head"><p class="sec-eyebrow"><b>02</b>My technical level</p><h2 class="sec-title">Skills</h2></header>
+  <div id="skills-list" class="skill-grid"></div>
+</div></section>
+
+<!-- ============ QUALIFICATION ============ -->
+<section id="qualification" class="section"><div class="wrap">
+  <header class="sec-head"><p class="sec-eyebrow"><b>03</b>My personal journey</p><h2 class="sec-title">Qualification</h2></header>
+  <div class="qual-grid">
+    <div class="tabs" role="tablist" aria-label="Qualification type">
+      <button class="tb on" role="tab" id="tab-education" aria-selected="true" aria-controls="tl" data-t="education"><i data-lucide="graduation-cap"></i><span>Education</span><small data-count="education"></small></button>
+      <button class="tb" role="tab" id="tab-work" aria-selected="false" aria-controls="tl" data-t="work"><i data-lucide="briefcase"></i><span>Work</span><small data-count="work"></small></button>
+    </div>
+    <div id="tl" class="tl" role="tabpanel" aria-labelledby="tab-education"></div>
+  </div>
+</div></section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="section alt"><div class="wrap">
+  <header class="sec-head"><p class="sec-eyebrow"><b>04</b>What I offer</p><h2 class="sec-title">Services</h2></header>
+  <div id="svc" class="svc-grid"></div>
+</div></section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section id="portfolio" class="section"><div class="wrap">
+  <header class="sec-head"><p class="sec-eyebrow"><b>05</b>Most recent works</p><h2 class="sec-title">Portfolio</h2></header>
+  <div class="pf">
+    <div id="pv" class="pv" tabindex="0" aria-label="Projects carousel"><div id="ptrack" class="ptrack"></div></div>
+    <div class="pf-nav">
+      <span id="pcount" class="pcount" aria-live="polite"></span>
+      <div id="dots" class="dots" role="tablist" aria-label="Project pagination"></div>
+      <div class="pf-arrows">
+        <button id="prev" class="arr" aria-label="Previous project"><i data-lucide="chevron-left"></i></button>
+        <button id="next" class="arr" aria-label="Next project"><i data-lucide="chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ CTA ============ -->
+<section id="cta" class="section cta-sec"><div class="wrap">
+  <div class="cta">
+    <div><h2>You have a new project?</h2>
+    <p>Contact me now and get help on your Web development projects.</p></div>
+    <a href="#contact" class="btn">Contact me <i data-lucide="send"></i></a>
+  </div>
+</div></section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section alt contact-sec"><div class="wrap">
+  <header class="sec-head"><p class="sec-eyebrow"><b>06</b>Get in touch</p><h2 class="sec-title">Contact me</h2></header>
+  <div class="contact-grid">
+    <div class="info-col">
+      <div class="info-card"><span class="icon-tile"><i data-lucide="phone"></i></span><div><h3 class="ct">Call me</h3><a class="info-val" data-k="phone"></a></div></div>
+      <div class="info-card"><span class="icon-tile"><i data-lucide="mail"></i></span><div><h3 class="ct">E-mail</h3><a class="info-val" data-k="email"></a></div></div>
+      <div class="info-card"><span class="icon-tile"><i data-lucide="map-pin"></i></span><div><h3 class="ct">Location</h3><span class="info-val" data-k="location"></span></div></div>
+    </div>
+    <form id="cf" class="form-card" novalidate>
+      <div class="form-row">
+        <div class="fw"><label for="f-n">Name</label><input id="f-n" name="name" autocomplete="name" placeholder="Your name"><small class="err"></small></div>
+        <div class="fw"><label for="f-e">E-mail</label><input id="f-e" name="email" type="email" autocomplete="email" placeholder="you@example.com"><small class="err"></small></div>
+      </div>
+      <div class="fw"><label for="f-s">Subject</label><input id="f-s" name="subject" placeholder="What is this about?"><small class="err"></small></div>
+      <div class="fw"><label for="f-m">Description</label><textarea id="f-m" name="message" rows="6" placeholder="Tell me about your project"></textarea><small class="err"></small></div>
+      <button class="btn" type="submit">Send message <i data-lucide="send"></i></button>
+      <p id="ok" class="ok" role="status"></p>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="ft-id"><span class="brand-mark">MK</span><div><h2 class="ft-name" data-k="name">Mohit Kumar</h2><p>Web Developer</p></div></div>
+      <nav class="ft-nav" aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
+      <div class="ft-social">
+        <a data-s="linkedin" aria-label="LinkedIn" href="#"><i data-lucide="linkedin"></i></a>
+        <a data-s="github" aria-label="GitHub" href="#"><i data-lucide="github"></i></a>
+        <a data-s="twitter" aria-label="Twitter (X)" href="#"><svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a data-s="instagram" aria-label="Instagram" href="#"><i data-lucide="instagram"></i></a>
+      </div>
+    </div>
+    <p id="copy" class="ft-copy"></p>
+  </div>
+</footer>
+
+<!-- ============ SERVICE MODAL ============ -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <button id="mx" aria-label="Close" class="mx"><i data-lucide="x"></i></button>
+    <span class="icon-tile"><i id="mi" data-lucide="code-2"></i></span>
+    <h3 id="mt"></h3><p id="mp"></p>
+    <a href="#contact" id="mc" class="btn">Discuss this service <i data-lucide="arrow-right"></i></a>
+  </div>
+</div>
+<a href="#home" id="up" aria-label="Scroll to top"><i data-lucide="arrow-up"></i></a>
+</body>
+</html>

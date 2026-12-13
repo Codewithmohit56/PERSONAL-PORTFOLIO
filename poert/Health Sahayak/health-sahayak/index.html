@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Home · Health Sahayak</title>
+  <meta name="description" content="Health Sahayak — hospital analytics, bed availability, doctor discovery and an AI health assistant.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%9D%A4%EF%B8%8F</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="">
+<nav class="hs-nav">
+  <div class="container-hs">
+    <a href="index.html" class="hs-brand">
+      <span class="hs-brand-mark">HS</span>
+      <span>
+        <span class="hs-brand-word">Health Sahayak</span>
+        <span class="hs-brand-tag">Care, connected.</span>
+      </span>
+    </a>
+    <div class="hs-links"><a href="index.html" data-nav-link class="active">Home</a><div class="dropdown d-inline-block"><a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" data-nav-link>Analytics</a><ul class="dropdown-menu"><li><a href="dashboard.html" class="dropdown-item">Hospital Overview</a></li><li><a href="patients.html" class="dropdown-item">Patient Insights</a></li><li><a href="staff.html" class="dropdown-item">Staff Performance</a></li><li><a href="finance.html" class="dropdown-item">Finance Evaluation</a></li><li><a href="efficiency.html" class="dropdown-item">Medical Efficiency</a></li></ul></div><a href="hospitals.html" data-nav-link>Find Hospitals</a><a href="doctors.html" data-nav-link>Find Doctors</a><a href="beds.html" data-nav-link>Bed Management</a></div>
+    <div class="hs-nav-actions">
+      <form class="hs-search-mini d-none d-lg-flex" data-hs-search="hospitals.html">
+        <i class="bi bi-search"></i>
+        <input type="text" name="q" placeholder="Search hospitals or doctors" aria-label="Search">
+      </form>
+      <a href="emergency.html" class="btn-hs-coral btn-hs-sm"><i class="bi bi-lightning-charge-fill"></i><span class="d-none d-sm-inline"> Emergency</span></a>
+      <button class="hs-navToggle" data-bs-toggle="offcanvas" data-bs-target="#hsMobileMenu" aria-label="Open menu"><i class="bi bi-list fs-4"></i></button>
+    </div>
+  </div>
+</nav>
+
+<div class="offcanvas offcanvas-end hs-offcanvas" tabindex="-1" id="hsMobileMenu" aria-labelledby="hsMobileMenuLabel">
+  <div class="offcanvas-header">
+    <span class="hs-brand-word" id="hsMobileMenuLabel">Menu</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Hospital Overview</a>
+    <a href="patients.html">Patient Insights</a>
+    <a href="staff.html">Staff Performance</a>
+    <a href="finance.html">Finance Evaluation</a>
+    <a href="efficiency.html">Medical Efficiency</a>
+    <a href="beds.html">Bed Management</a>
+    <a href="hospitals.html">Find Hospitals</a>
+    <a href="doctors.html">Find Doctors</a>
+    <a href="emergency.html" class="text-coral-hs">Emergency Beds</a>
+    <!-- <a href="chatbot.html">AI Health Assistant</a> -->
+  </div>
+</div>
+
+
+<header class="hs-hero">
+  <div class="container-hs">
+    <div class="hs-blob"></div>
+    <div class="hs-hero-grid">
+      <div>
+        <span class="hs-demo-flag"><i class="bi bi-info-circle"></i> Demo platform &middot; sample healthcare data</span>
+        <h1>Healthcare information,<br>in one place.</h1>
+        <p class="lead">Health Sahayak brings hospital analytics, bed availability, doctor discovery and emergency access into a single assistant &mdash; so you spend less time searching and more time getting care.</p>
+        <form class="hs-hero-search" data-hs-search="hospitals.html">
+          <i class="bi bi-search ms-2 my-auto text-body-secondary"></i>
+          <input type="text" name="q" placeholder="Search a hospital, doctor or specialty&hellip;" aria-label="Search">
+          <button type="submit" class="btn-hs-primary">Search</button>
+        </form>
+        <div class="hs-quick-actions">
+          <a href="doctors.html" class="btn-hs-outline"><i class="bi bi-person-badge"></i> Find Doctors</a>
+          <a href="hospitals.html" class="btn-hs-outline"><i class="bi bi-hospital"></i> Find Hospitals</a>
+          <a href="emergency.html" class="btn-hs-coral"><i class="bi bi-lightning-charge-fill"></i> Emergency Beds</a>
+          <a href="dashboard.html" class="btn-hs-outline"><i class="bi bi-bar-chart"></i> Hospital Dashboard</a>
+          <!-- <button class="btn-hs-outline" id="homeOpenChat" type="button"><i class="bi bi-chat-heart"></i> AI Health Assistant</button> -->
+        </div>
+      </div>
+      <div class="hs-hero-glimpse">
+        <div class="hs-glimpse-float a"><i class="bi bi-arrow-up-short"></i> 160 beds free now</div>
+        <div class="hs-glimpse-panel">
+          <div class="hs-glimpse-head">
+            <div><span class="hs-glimpse-dot"></span><b>Network snapshot</b></div>
+            <span class="hs-chip status-open">Demo data</span>
+          </div>
+          <div class="hs-glimpse-grid">
+            <div class="hs-glimpse-stat"><div class="num">6</div><div class="lbl">Partner hospitals</div></div>
+            <div class="hs-glimpse-stat"><div class="num">900</div><div class="lbl">Network beds</div></div>
+            <div class="hs-glimpse-stat"><div class="num">135</div><div class="lbl">Doctors</div></div>
+            <div class="hs-glimpse-stat"><div class="num">73.3%</div><div class="lbl">Bed occupancy</div></div>
+          </div>
+        </div>
+        <div class="hs-glimpse-float b"><i class="bi bi-lightning-charge-fill"></i> 28 ER beds open</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section-tight">
+  <div class="container-hs">
+    <div class="hs-stat-strip" id="homeStatStrip">
+      <div><div class="num skeleton-num">&hellip;</div><div class="lbl">Patients treated this year</div></div>
+      <div><div class="num skeleton-num">&hellip;</div><div class="lbl">Beds available now</div></div>
+      <div><div class="num skeleton-num">&hellip;</div><div class="lbl">Doctors on the network</div></div>
+      <div><div class="num skeleton-num">&hellip;</div><div class="lbl">Partner hospitals</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-hs">
+    <h2 class="mb-2">Everything a hospital network needs to track</h2>
+    <p class="mb-4">Six focused dashboards, all reading from the same live dataset.</p>
+    <div class="row g-3">
+      <div class="col-sm-6 col-lg-4">
+        <a class="text-decoration-none" href="dashboard.html"><div class="hs-feature-card">
+          <div class="hs-feature-icon"><i class="bi bi-graph-up"></i></div>
+          <h3>Hospital Overview</h3><p>Patients, doctors, nurses, beds and occupancy at a glance.</p>
+          <span class="text-primary-hs small fw-semibold">Open dashboard &rarr;</span>
+        </div></a>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <a class="text-decoration-none" href="patients.html"><div class="hs-feature-card">
+          <div class="hs-feature-icon"><i class="bi bi-people"></i></div>
+          <h3>Patient Insights</h3><p>Age, gender, admissions and discharge trends, filterable by department.</p>
+          <span class="text-primary-hs small fw-semibold">Open dashboard &rarr;</span>
+        </div></a>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <a class="text-decoration-none" href="staff.html"><div class="hs-feature-card">
+          <div class="hs-feature-icon"><i class="bi bi-person-vcard"></i></div>
+          <h3>Staff Performance</h3><p>Doctors, nurses, experience levels and patient-to-staff ratios.</p>
+          <span class="text-primary-hs small fw-semibold">Open dashboard &rarr;</span>
+        </div></a>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <a class="text-decoration-none" href="finance.html"><div class="hs-feature-card">
+          <div class="hs-feature-icon"><i class="bi bi-cash-coin"></i></div>
+          <h3>Finance Evaluation</h3><p>Revenue, expenses, department costs and cost per patient.</p>
+          <span class="text-primary-hs small fw-semibold">Open dashboard &rarr;</span>
+        </div></a>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <a class="text-decoration-none" href="efficiency.html"><div class="hs-feature-card">
+          <div class="hs-feature-icon"><i class="bi bi-speedometer2"></i></div>
+          <h3>Medical Efficiency</h3><p>Bed utilization, length of stay, discharge and doctor efficiency.</p>
+          <span class="text-primary-hs small fw-semibold">Open dashboard &rarr;</span>
+        </div></a>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <a class="text-decoration-none" href="beds.html"><div class="hs-feature-card">
+          <div class="hs-feature-icon"><i class="bi bi-grid-3x3-gap"></i></div>
+          <h3>Bed Management</h3><p>Live bed-by-bed status &mdash; available, occupied, reserved, cleaning.</p>
+          <span class="text-primary-hs small fw-semibold">Open dashboard &rarr;</span>
+        </div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container-hs">
+    <div class="hs-emergency-banner">
+      <div>
+        <h2>Need urgent care right now?</h2>
+        <p class="mb-0">See which hospitals have free emergency beds nearest to you, sorted by distance.</p>
+      </div>
+      <div class="text-center">
+        <div class="hs-emergency-number">108</div>
+        <div class="small text-body-secondary">Sample ambulance helpline</div>
+      </div>
+      <a href="emergency.html" class="btn-hs-coral">Find Emergency Beds</a>
+    </div>
+  </div>
+</section>
+
+
+<footer class="hs-footer">
+  <div class="container-hs">
+    <div class="row g-4">
+      <div class="col-6 col-md-3 fcol">
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <span class="hs-brand-mark" style="width:32px;height:32px;font-size:0.85rem;">HS</span>
+          <span class="hs-brand-word" style="font-size:1.05rem;">Health Sahayak</span>
+        </div>
+        <p class="small">Healthcare information, in one place. A demo project — not a real hospital network.</p>
+      </div>
+      <div class="col-6 col-md-3 fcol">
+        <h4>Platform</h4>
+        <a href="dashboard.html">Hospital Overview</a>
+        <a href="patients.html">Patient Insights</a>
+        <a href="beds.html">Bed Management</a>
+        <a href="hospitals.html">Find Hospitals</a>
+      </div>
+      <div class="col-6 col-md-3 fcol">
+        <h4>Care</h4>
+        <a href="doctors.html">Find Doctors</a>
+        <a href="emergency.html">Emergency Beds</a>
+        <!-- <a href="chatbot.html">AI Health Assistant</a> -->
+      </div>
+      <div class="col-6 col-md-3 fcol">
+        <h4>About this project</h4>
+        <a href="README.md">Demo dataset — no real patient data</a>
+        <a href="https://getbootstrap.com" target="_blank" rel="noopener">Built with Bootstrap 5 &amp; Chart.js</a>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>&copy; <span data-year></span> Health Sahayak. Demo project — all data shown is sample data.</span>
+      <span>Built for portfolio / academic demonstration.</span>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <!-- <script src="js/chatbot.js"></script> -->
+  <script src="js/app.js"></script>
+
+<script src="js/home.js"></script>
+</body>
+</html>

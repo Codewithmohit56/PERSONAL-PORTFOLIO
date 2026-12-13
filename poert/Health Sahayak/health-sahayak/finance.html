@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Finance Evaluation · Health Sahayak</title>
+  <meta name="description" content="Hospital network finance dashboard: revenue, expenses, department costs and cost per patient.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%9D%A4%EF%B8%8F</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="">
+<nav class="hs-nav">
+  <div class="container-hs">
+    <a href="index.html" class="hs-brand">
+      <span class="hs-brand-mark">HS</span>
+      <span>
+        <span class="hs-brand-word">Health Sahayak</span>
+        <span class="hs-brand-tag">Care, connected.</span>
+      </span>
+    </a>
+    <div class="hs-links"><a href="index.html" data-nav-link>Home</a><div class="dropdown d-inline-block"><a href="#" class="dropdown-toggle active" data-bs-toggle="dropdown" aria-expanded="false" data-nav-link>Analytics</a><ul class="dropdown-menu"><li><a href="dashboard.html" class="dropdown-item">Hospital Overview</a></li><li><a href="patients.html" class="dropdown-item">Patient Insights</a></li><li><a href="staff.html" class="dropdown-item">Staff Performance</a></li><li><a href="finance.html" class="dropdown-item active">Finance Evaluation</a></li><li><a href="efficiency.html" class="dropdown-item">Medical Efficiency</a></li></ul></div><a href="hospitals.html" data-nav-link>Find Hospitals</a><a href="doctors.html" data-nav-link>Find Doctors</a><a href="beds.html" data-nav-link>Bed Management</a></div>
+    <div class="hs-nav-actions">
+      <form class="hs-search-mini d-none d-lg-flex" data-hs-search="hospitals.html">
+        <i class="bi bi-search"></i>
+        <input type="text" name="q" placeholder="Search hospitals or doctors" aria-label="Search">
+      </form>
+      <a href="emergency.html" class="btn-hs-coral btn-hs-sm"><i class="bi bi-lightning-charge-fill"></i><span class="d-none d-sm-inline"> Emergency</span></a>
+      <button class="hs-navToggle" data-bs-toggle="offcanvas" data-bs-target="#hsMobileMenu" aria-label="Open menu"><i class="bi bi-list fs-4"></i></button>
+    </div>
+  </div>
+</nav>
+
+<div class="offcanvas offcanvas-end hs-offcanvas" tabindex="-1" id="hsMobileMenu" aria-labelledby="hsMobileMenuLabel">
+  <div class="offcanvas-header">
+    <span class="hs-brand-word" id="hsMobileMenuLabel">Menu</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Hospital Overview</a>
+    <a href="patients.html">Patient Insights</a>
+    <a href="staff.html">Staff Performance</a>
+    <a href="finance.html">Finance Evaluation</a>
+    <a href="efficiency.html">Medical Efficiency</a>
+    <a href="beds.html">Bed Management</a>
+    <a href="hospitals.html">Find Hospitals</a>
+    <a href="doctors.html">Find Doctors</a>
+    <a href="emergency.html" class="text-coral-hs">Emergency Beds</a>
+    <a href="chatbot.html">AI Health Assistant</a>
+  </div>
+</div>
+
+<div class="hs-tabbar"><a href="dashboard.html" class="">Hospital Overview</a><a href="patients.html" class="">Patient Insights</a><a href="staff.html" class="">Staff Performance</a><a href="finance.html" class="active">Finance Evaluation</a><a href="efficiency.html" class="">Medical Efficiency</a></div>
+<section class="hs-page-header">
+  <div class="container-hs">
+    <span class="hs-demo-flag"><i class="bi bi-info-circle"></i> Demo dataset &middot; figures in &#8377; Lakhs</span>
+    <h1>Finance Evaluation</h1>
+    <p>Revenue, expenses, department costs and cost per patient across the network.</p>
+  </div>
+</section>
+<div class="container-hs pb-5">
+  <div class="row g-3 mb-3">
+    <div class="col-6 col-md-3"><div class="hs-kpi"><div class="kpi-top"><span class="kpi-icon tone-mint"><i class="bi bi-graph-up-arrow"></i></span></div><div class="kpi-val" id="kpiFinRevenue">&ndash;</div><div class="kpi-lbl">Total Revenue</div><div class="kpi-sub">&#8377; Lakhs, YTD</div></div></div>
+    <div class="col-6 col-md-3"><div class="hs-kpi"><div class="kpi-top"><span class="kpi-icon tone-coral"><i class="bi bi-graph-down-arrow"></i></span></div><div class="kpi-val" id="kpiFinExpenses">&ndash;</div><div class="kpi-lbl">Total Expenses</div><div class="kpi-sub">&#8377; Lakhs, YTD</div></div></div>
+    <div class="col-6 col-md-3"><div class="hs-kpi"><div class="kpi-top"><span class="kpi-icon tone-primary"><i class="bi bi-wallet2"></i></span></div><div class="kpi-val" id="kpiFinNet">&ndash;</div><div class="kpi-lbl">Net Income</div><div class="kpi-sub">&#8377; Lakhs, YTD</div></div></div>
+    <div class="col-6 col-md-3"><div class="hs-kpi"><div class="kpi-top"><span class="kpi-icon tone-amber"><i class="bi bi-receipt"></i></span></div><div class="kpi-val" id="kpiFinCost">&ndash;</div><div class="kpi-lbl">Cost per Patient</div><div class="kpi-sub">&#8377;, approx.</div></div></div>
+  </div>
+
+  <div class="row g-3 mb-3">
+    <div class="col-lg-7"><div class="hs-panel"><div class="hs-panel-head"><h2>Monthly Revenue vs. Expenses</h2><span class="hint">&#8377; Lakhs</span></div><div class="hs-chart-wrap"><canvas id="chartFinTrend" role="img" aria-label="Line chart of monthly revenue versus expenses"></canvas></div></div></div>
+    <div class="col-lg-5"><div class="hs-panel"><div class="hs-panel-head"><h2>Department Costs</h2><span class="hint">Share of total</span></div><div class="hs-chart-wrap"><canvas id="chartFinDept" role="img" aria-label="Doughnut chart of costs by department"></canvas></div></div></div>
+  </div>
+
+  <div class="hs-panel">
+    <div class="hs-panel-head"><h2>Department Cost Breakdown</h2></div>
+    <div class="hs-table-wrap">
+      <table class="hs-table">
+        <thead><tr><th>Department</th><th>Cost (&#8377; Lakhs)</th><th>Share of Total Expenses</th></tr></thead>
+        <tbody id="finTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<footer class="hs-footer">
+  <div class="container-hs">
+    <div class="row g-4">
+      <div class="col-6 col-md-3 fcol">
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <span class="hs-brand-mark" style="width:32px;height:32px;font-size:0.85rem;">HS</span>
+          <span class="hs-brand-word" style="font-size:1.05rem;">Health Sahayak</span>
+        </div>
+        <p class="small">Healthcare information, in one place. A demo project — not a real hospital network.</p>
+      </div>
+      <div class="col-6 col-md-3 fcol">
+        <h4>Platform</h4>
+        <a href="dashboard.html">Hospital Overview</a>
+        <a href="patients.html">Patient Insights</a>
+        <a href="beds.html">Bed Management</a>
+        <a href="hospitals.html">Find Hospitals</a>
+      </div>
+      <div class="col-6 col-md-3 fcol">
+        <h4>Care</h4>
+        <a href="doctors.html">Find Doctors</a>
+        <a href="emergency.html">Emergency Beds</a>
+        <a href="chatbot.html">AI Health Assistant</a>
+      </div>
+      <div class="col-6 col-md-3 fcol">
+        <h4>About this project</h4>
+        <a href="README.md">Demo dataset — no real patient data</a>
+        <a href="https://getbootstrap.com" target="_blank" rel="noopener">Built with Bootstrap 5 &amp; Chart.js</a>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>&copy; <span data-year></span> Health Sahayak. Demo project — all data shown is sample data.</span>
+      <span>Built for portfolio / academic demonstration.</span>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="js/finance.js"></script>
+</body>
+</html>
